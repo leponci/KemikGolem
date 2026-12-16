@@ -1,0 +1,15 @@
+name: KemikGolem
+version: '${project.version}'
+main: me.kemikgolem.KemikGolemPlugin
+api-version: '1.21'
+description: Kafatasi surusunden dogan, yalnizca kristallere atilan oklarla yaralanan Kemik Golemi boss'u
+commands:
+  kemikgolem:
+    description: Kemik Golemi boss komutlari
+    usage: /kemikgolem <spawn|remove|info|kristal|can>
+    aliases: [kgolem, golemboss]
+    permission: kemikgolem.admin
+permissions:
+  kemikgolem.admin:
+    description: Kemik Golemi komutlarini kullanma
+    default: op

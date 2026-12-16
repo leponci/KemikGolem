@@ -1,0 +1,17 @@
+KEMIK GOLEMI - Spigot 1.21.11 (Java 21)
+
+DERLEME (bir kez):
+  1) JDK 21 ve Apache Maven kur.
+  2) Bu klasorde build.bat (Windows) veya ./build.sh calistir.
+  3) target/KemikGolem-1.0.0.jar dosyasini sunucunun plugins klasorune at, sunucuyu baslat.
+
+KOMUTLAR (yetki: kemikgolem.admin, varsayilan OP)
+  /kemikgolem spawn        Karsindaki 16 blok ileride boss'u cagirir
+  /kemikgolem remove       Tum boss'lari siler
+  /kemikgolem info         Surum/API ve boss durumu (dogrulama icin)
+  /kemikgolem kristal      Kristal dalgasini hemen baslatir (test)
+  /kemikgolem kombo <0-4>  Komboyu hemen oynatir (test)
+  /kemikgolem can <sayi>   Boss canini ayarlar (test)
+
+KURAL: Golem yalnizca kristallere atilan OKLA hasar alir. Diger her hasar iptal edilir.
+Ayarlar: plugins/KemikGolem/config.yml

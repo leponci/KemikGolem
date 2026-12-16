@@ -1,0 +1,32 @@
+# KemikGolem ayarlari  (degistirdikten sonra sunucuyu yeniden baslat veya /kemikgolem info ile kontrol et)
+
+boss:
+  max-health: 1500.0        # Boss'un toplam cani (sadece kristallerle azalir)
+  base-damage: 8.0          # Temel yumruk hasari (kombolar bunu carpar). 2 = 1 kalp
+  move-speed: 0.17          # Tick basina yurume hizi (blok). Ofkeliyken x1.35
+  hitbox-scale: 2.8         # Gorunmez demir golem hitbox'inin boyutu
+  detect-range: 60.0        # Oyuncu algilama mesafesi
+  enrage-below: 0.5         # Can orani bunun altina inince ofkelenir
+  bar-range: 90.0           # Can barini gorme mesafesi
+
+crystals:
+  per-wave: 4               # Normal dalgadaki kristal sayisi
+  per-wave-enraged: 6       # Ofkeli dalgadaki kristal sayisi
+  damage: 90.0              # Kristal patlayinca boss'a giden hasar
+  lifetime-ticks: 300       # Kristalin omru (20 tick = 1 sn). Bitince boss iyilesir
+  wave-cooldown-ticks: 220  # Bir dalga bittikten sonra yenisine kadar bekleme
+  heal-percent-if-expired: 2.0   # Patlatilmayan her kristal icin max cana gore % iyilesme
+  min-radius: 9.0
+  max-radius: 15.0
+
+model:
+  skull-scale: 1.0          # Kafatasi modellerinin boyut carpani (oyunda cok kucuk/buyukse degistir)
+  flip-front: false         # Kafatasi disariya degil iceri bakiyorsa true yap
+
+rewards:
+  xp: 600
+  items:                    # MATERIAL:adet
+    - NETHER_STAR:1
+    - DIAMOND:8
+    - BONE_BLOCK:16
+  commands: []              # Ornek: - "give %player% netherite_ingot 2"
